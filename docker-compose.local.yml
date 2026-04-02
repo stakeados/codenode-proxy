@@ -118,7 +118,7 @@ services:
       - frontend
       - backend
     ports:
-      - "127.0.0.1:3000:3000"
+      - "3005:3000"
     environment:
       DATABASE_URL: postgresql://cliproxyapi:${POSTGRES_PASSWORD}@postgres:5432/cliproxyapi
       CLIPROXYAPI_MANAGEMENT_URL: http://cliproxyapi:8317/v0/management
